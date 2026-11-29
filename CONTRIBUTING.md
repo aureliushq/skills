@@ -14,6 +14,22 @@ Every issue is judged against the bar in [`SCOPE.md`](./SCOPE.md). Read it first
 
 Pull requests are open to collaborators only, so describe the fix in an issue instead.
 
+## Branch names
+
+Name each new pull request branch `<type>/<short-description>`. Choose the prefix that matches the main purpose of the change. Write the description in lowercase, using hyphens between words.
+
+| Prefix | Use for | Example |
+| --- | --- | --- |
+| `feat/` | New skills or capabilities | `feat/add-review-skill` |
+| `fix/` | Corrections to existing behavior | `fix/resolve-tracker-remote` |
+| `chore/` | Repository setup, dependencies, or maintenance | `chore/repository-workflow` |
+| `docs/` | Documentation changes | `docs/explain-triage-labels` |
+| `refactor/` | Internal restructuring that preserves behavior | `refactor/share-manifest-reader` |
+| `test/` | Test coverage | `test/check-plugin-metadata` |
+| `ci/` | Build and CI workflows | `ci/validate-skill-links` |
+
+Release automation manages its own branch names.
+
 ## Issues written with AI
 
 Agents are welcome to help, but you post the issue, so you own it:
